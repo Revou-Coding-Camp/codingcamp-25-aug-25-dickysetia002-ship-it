@@ -1,0 +1,38 @@
+/* Custom CSS untuk modal kustom */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Overlay gelap transparan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Pastikan di atas semua elemen lain */
+    visibility: hidden; /* Sembunyikan secara default */
+    opacity: 0;
+    transition: visibility 0s, opacity 0.3s ease-in-out;
+}
+.modal-overlay.show {
+    visibility: visible;
+    opacity: 1;
+}
+.modal-content {
+    background-color: white;
+    padding: 2.5rem; /* p-10 */
+    border-radius: 0.75rem; /* rounded-xl */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-xl */
+    width: 90%;
+    max-width: 400px; /* Lebar modal */
+    text-align: center;
+    transform: translateY(-20px); /* Efek masuk */
+    transition: transform 0.3s ease-out;
+}
+.modal-overlay.show .modal-content {
+    transform: translateY(0);
+}

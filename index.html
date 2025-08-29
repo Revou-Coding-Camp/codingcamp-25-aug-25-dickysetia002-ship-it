@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Anonymous | Personal Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link ke file style.css eksternal -->
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 bg-white shadow-md z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="images/source-code.png" alt="Logo" class="rounded-full shadow-sm w-10 h-10 object-cover">
+                <span class="text-2xl font-bold text-blue-600">Anonymous</span>
+            </div>
+            <nav class="space-x-6 text-sm font-medium">
+                <a href="#home" class="hover:text-blue-600 transition-colors duration-300">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition-colors duration-300">About Me</a>
+                <a href="#my-projects" class="hover:text-blue-600 transition-colors duration-300">My Projects</a>
+                <a href="#contact-me" class="hover:text-blue-600 transition-colors duration-300">Message Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-indigo-500 to-blue-500 text-white py-20">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-8">
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <h1 class="text-4xl lg:text-5xl font-extrabold mb-4">
+                    Hi, <span class="text-yellow-300" id="user"></span> I'm Anonymous<br>
+                    Web Developer & Designer
+                </h1>
+                <p class="text-lg mb-6 max-w-lg lg:max-w-none mx-auto lg:mx-0">
+                    I build sleek and functional web experiences that leave a lasting impression.
+                </p>
+                <a href="#my-projects" class="inline-block bg-yellow-400 text-gray-900 font-semibold px-6 py-3 rounded-lg shadow-lg hover:bg-yellow-300 hover:scale-105 hover:shadow-xl transition-all duration-300">
+                    Explore My Work
+                </a>
+            </div>
+            <div class="lg:w-1/2">
+                <img src="images/alex-kotliarskyi-ourQHRTE2IM-unsplash.jpg" 
+                     alt="Coding illustration" 
+                     class="mx-auto rounded-lg shadow-xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me -->
+<section id="about" class="py-16 bg-white">
+  <div class="container mx-auto flex flex-col lg:flex-row items-center px-6 max-w-4xl"> 
+    <img src="images/charlie-green-3JmfENcL24M-unsplash.jpg" 
+       class="rounded-full shadow-lg mx-auto mb-6 lg:mb-0 w-64 h-64 object-cover flex-shrink-0 hover:scale-105 transition-transform duration-300" 
+       alt="Profile Photo">
+
+    <div class="lg:ml-10 text-center lg:text-left flex-grow"> 
+      <h2 class="text-3xl font-bold mb-4">About Me</h2>
+      <p class="text-gray-600 leading-relaxed max-w-2xl mx-auto lg:mx-0"> 
+        Hello! I'm Anonymous, a passionate web developer and designer with a keen eye for detail and a drive to create exceptional digital experiences. With a strong background in crafting intuitive user interfaces and robust front-end solutions, I love transforming ideas into engaging, responsive, and visually appealing websites. My journey in web development is fueled by continuous learning and a commitment to staying updated with the latest industry trends and technologies. I am currently honing my skills as a dedicated student at RevoU, constantly pushing boundaries and expanding my expertise in various programming languages and frameworks.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- My Projects Section -->
+    <section id="my-projects" class="bg-gradient-to-br from-purple-100 via-blue-100 to-pink-100 py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-extrabold text-center mb-16 text-gray-900 drop-shadow-sm">My Creative Portfolio</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Project Card 1 -->
+                <div class="group relative bg-white rounded-xl shadow-xl overflow-hidden transform hover:-translate-y-2 group-hover:shadow-2xl transition-all duration-300 ease-in-out">
+                    <img src="images/carlos-muza-hpjSkU2UYSU-unsplash.jpg" 
+                               alt="E-commerce Website Project" 
+                               class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"> 
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-blue-700">E-commerce Platform</h3>
+                        <p class="text-gray-600 text-sm mb-4">A responsive e-commerce site with product listings, cart functionality, and secure checkout.</p>
+                        <a href="#" class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors duration-200">
+                            View Details
+                            <svg class="ml-2 w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="group relative bg-white rounded-xl shadow-xl overflow-hidden transform hover:-translate-y-2 group-hover:shadow-2xl transition-all duration-300 ease-in-out">
+                    <img src="images/christopher-gower-m_HRfLhgABo-unsplash.jpg" 
+                               alt="Blog Platform Project" 
+                               class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"> 
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-purple-700">Interactive Blog Platform</h3>
+                        <p class="text-gray-600 text-sm mb-4">Developed a content management system for blogging, featuring user authentication, post creation, and dynamic rendering.</p>
+                        <a href="#" class="inline-flex items-center text-purple-600 hover:text-purple-800 font-medium transition-colors duration-200">
+                            View Details
+                            <svg class="ml-2 w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="group relative bg-white rounded-xl shadow-xl overflow-hidden transform hover:-translate-y-2 group-hover:shadow-2xl transition-all duration-300 ease-in-out">
+                    <img src="images/dayne-topkin-y5_mFlLMwJk-unsplash.jpg" 
+                               alt="Landing Page Project" 
+                               class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"> 
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-yellow-700">Dynamic Landing Page</h3>
+                        <p class="text-gray-600 text-sm mb-4">A sleek, high-converting landing page designed to capture leads and showcase features.</p>
+                        <a href="#" class="inline-flex items-center text-yellow-600 hover:text-yellow-800 font-medium transition-colors duration-200">
+                            View Details
+                            <svg class="ml-2 w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Me Section -->
+    <section id="contact-me" class="container mx-auto px-6 py-20">
+        <h2 class="text-4xl font-bold text-center mb-12 text-gray-900">Message Us</h2>
+        <div class="flex flex-col lg:flex-row justify-center space-y-10 lg:space-y-0 lg:space-x-16">
+            <!-- Form -->
+            <div class="lg:w-1/2 p-8 bg-white rounded-xl shadow-lg">
+                <form id="contact-form" class="space-y-6">
+                    <div>
+                        <label for="name-input" class="block text-sm font-medium text-gray-700 mb-1">Nama:</label>
+                        <input type="text" id="name-input" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition-all duration-300" required>
+                    </div>
+                    <div>
+                        <label for="email-input" class="block text-sm font-medium text-gray-700 mb-1">Email:</label>
+                        <input type="email" id="email-input" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition-all duration-300" required>
+                    </div>
+                    <div>
+                        <label for="subject-input" class="block text-sm font-medium text-gray-700 mb-1">Subjek:</label>
+                        <input type="text" id="subject-input" name="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition-all duration-300" required>
+                    </div>
+                    <div>
+                        <label for="message-input" class="block text-sm font-medium text-gray-700 mb-1">Pesan:</label>
+                        <textarea id="message-input" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition-all duration-300" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-semibold py-3 rounded-lg hover:bg-blue-700 hover:scale-105 hover:shadow-xl transition-all duration-300">
+                        Kirim Pesan
+                    </button>
+                </form>
+            </div>
+
+            <!-- Form Result -->
+            <div class="lg:w-1/2 p-8 bg-white rounded-xl shadow-lg">
+                <h3 class="text-xl font-semibold mb-4 text-blue-600">Detail Pesan Anda</h3>
+                <div id="result-container" class="bg-gray-100 p-6 rounded-lg border border-gray-200">
+                    <p class="text-sm text-gray-500 mb-2">Waktu Saat Ini: <span id="current-time" class="font-medium"></span></p>
+                    <div id="result-display" class="text-gray-700 space-y-2">
+                        <p><strong>Nama:</strong> <span id="display-name">...</span></p>
+                        <p><strong>Email:</strong> <span id="display-email">...</span></p>
+                        <p><strong>Subjek:</strong> <span id="display-subject">...</span></p>
+                        <p><strong>Pesan:</strong> <span id="display-message">...</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-8 text-center">
+        <div class="container mx-auto px-6">
+            <p>&copy; 2025 Anonymous. All rights reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">Crafted with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- Custom Modal Structure for Form Validation/Success -->
+    <div id="custom-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h3 id="modal-title" class="text-2xl font-bold mb-4 text-gray-900"></h3>
+            <p id="modal-message" class="text-gray-700 mb-6"></p>
+            <button id="modal-close-button" class="bg-blue-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 hover:scale-105 hover:shadow-xl transition-all duration-300">
+                OK
+            </button>
+        </div>
+    </div>
+
+    <!-- Custom Greet User Modal Structure -->
+    <div id="greet-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h3 class="text-2xl font-bold mb-4 text-gray-900">Selamat Datang!</h3>
+            <p class="text-gray-700 mb-2">Silakan masukkan nama Anda:</p>
+            <input type="text" id="greet-username-input" class="w-full px-4 py-2 border border-gray-300 rounded-lg mb-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-300" placeholder="Nama Anda">
+            <p id="greet-error-message" class="text-red-500 text-sm mb-4 hidden"></p> 
+            <button id="greet-submit-button" class="bg-blue-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 hover:scale-105 hover:shadow-xl transition-all duration-300">
+                Lanjutkan
+            </button>
+        </div>
+    </div>
+
+    <!-- External JavaScript file with cache-busting -->
+    <script src="js/script.js?v=202508300659"></script> 
+
+</body>
+</html>
